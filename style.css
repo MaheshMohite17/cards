@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(11, 241, 11);
+}
+.card1{
+    width: 6rem;
+    height: 9rem;
+    background-color: rgb(251, 251, 245);
+    top: 2rem;
+    left: 2rem;
+    border-radius: 0.5rem;
+    position: relative;
+    }
+    
+    .card1::before {
+        content: '';
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: red;
+        top: 3rem;
+        left: 1.84rem;
+        display: block;
+        border-radius: 50%;
+    }
+
+
+    .card1::after{
+        content: '';
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: red;
+        top: 3rem;
+        left: 2.8rem;
+        display: block;
+        border-radius: 50%;
+
+    }
+    .triangle{
+        width: 1rem;
+        height: 1rem;
+        position: absolute;
+        background-color: red;
+        top: 4.3rem;
+        left: 33.2px;
+        border-left: 16px solid white;
+        border-right: 15.8px solid white;
+        border-bottom: 16px solid red;
+        transform: rotate(180deg);
+
+    }
+    .A{
+
+        position: absolute;
+        top: 5px;
+        left: 5px;
+        background-color: white;
+    }
+    .a1{
+        position: absolute;
+        top: 7.4rem;
+        left: 5rem;
+        background-color: white;
+    }
+
+
+
+.card2{
+    
+    width: 6rem;
+    height: 9rem;
+    background-color: rgb(252, 252, 252);
+    top: 2rem;
+    left: 18rem;
+    border-radius: 0.5rem;
+    position: absolute;
+    }
+    
+    .card2::before{
+        content: '';
+        width: 0rem;
+        height: 0rem;
+        position: absolute;
+        background-color: rgb(238, 17, 17);
+        top: 4.3rem;
+        left: 2rem;
+        border-left: 16px solid white;
+        border-right: 15.8px solid white;
+        border-bottom: 23px solid rgb(250, 8, 8);
+        transform: rotate(180deg);
+
+
+        
+    }
+    .card2::after{
+        content: '';
+        width: 0rem;
+        height: 0rem;
+        position: absolute;
+        background-color: rgb(242, 13, 13);
+        top: 3rem;
+        left: 32px;
+        border-left: 16px solid white;
+        border-right: 15.8px solid white;
+        border-bottom: 21.2px solid rgb(247, 9, 9);
+        
+
+    }
+    .at{
+        position: absolute;
+        left: 4.8rem ;
+        top: 7.4rem;
+        background-color: white;
+    }
+    .at2{
+        position: absolute;
+        background-color: white;
+        top: 6px;
+        left: 8px;
+    }
+    .card3{
+        width:6rem ;
+        height: 9rem;
+        position: absolute;
+        background-color: white;
+        left: 10rem;
+        top: 2rem;
+        border-radius: .5rem ;
+
+    }
+    .card3::before{
+        content: '';
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: rgb(4, 4, 4);
+        top: 4rem;
+        left: 1.84rem;
+        display: block;
+        border-radius: 50%;
+        z-index: 2;
+        
+    }
+
+    .card3::after{
+        content: '';
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: rgb(9, 8, 8);
+        top: 4rem;
+        left: 2.8rem;
+        display: block;
+        border-radius: 50%;
+        z-index: 2;
+    }
+    .triangle2{
+        width: 1rem;
+        height: 1rem;
+        position: absolute;
+        background-color: red;
+        top: 3.2rem;
+        left: 33.333px;
+        border-left: 16px solid white;
+        border-right: 15.8px solid white;
+        border-bottom: 16px solid rgb(2, 2, 2);
+    }
+    .stand{
+        width: 1rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: black;
+        top: 4.8rem;
+        left: 2.5rem;
+    }
+    .stand::before{
+        content: '';
+        width: 1rem;
+        height: 1rem;
+        position: absolute;
+        background-color: rgb(255, 255, 253);
+        left: .7rem;
+        top: .5rem;
+        border-radius: 50%;
+        z-index: 2;
+    }
+    .stand::after{
+         content: '';
+        width: 1rem;
+        height: 1rem;
+        position: absolute;
+        background-color: rgb(253, 253, 253);
+        left: -.5rem;
+        top: .5rem;
+        border-radius: 50%;
+        
+         
+
+    }
+    .a3{
+        position: absolute;
+        left: 4.8rem ;
+        top: 7.4rem;
+        background-color: white;
+    }
+    .ac3{
+        position: absolute;
+        background-color: white;
+        top: 6px;
+        left: 8px;
+    }
+    .card4{
+        width:6rem ;
+        height: 9rem;
+        position: absolute;
+        background-color: white;
+        left: 26rem;
+        top: 2rem;
+        border-radius: .5rem ;
+        
+        
+    }
+    .card4::before{
+        content: '';
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: rgb(4, 4, 4);
+        top: 4rem;
+        left: 1.84rem;
+        display: block;
+        border-radius: 50%;
+        z-index: 7;
+    }
+    .card4::after{
+        content: '';
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: rgb(6, 6, 6);
+        top: 4rem;
+        left: 2.7rem;
+        display: block;
+        border-radius: 50%;
+        z-index: 7;
+        
+    }
+    .circle{
+        width: 1.5rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: rgb(9, 9, 9);
+        top: 3.2rem;
+        left: 2.29rem;
+        display: block;
+        border-radius: 50%;
+        
+    }
+    .stand2{
+        width: 1rem;
+        height: 1.5rem;
+        position: absolute;
+        background-color: black;
+        top: 4.8rem;
+        left: 2.4rem;
+        border-bottom: 30rem;
+        
+    }
+.stand2::before{
+        content: '';
+        width: 1rem;
+        height: 1rem;
+        position: absolute;
+        background-color: rgb(255, 255, 253);
+        left: .7rem;
+        top: .59rem;
+        border-radius: 50%;
+        z-index: 2;
+        
+    }
+    .stand2::after{
+         content: '';
+        width: 1rem;
+        height: 1rem;
+        position: absolute;
+        background-color: rgb(253, 253, 253);
+        left: -.5rem;
+        top: .59rem;
+        border-radius: 50%;
+        z-index: 2;
+    }
+    .A4{
+        position: absolute;
+        left: 4.8rem ;
+        top: 7.4rem;
+        background-color: white;
+
+    }
+    .ac4{
+        position: absolute;
+        background-color: white;
+        top: 6px;
+        left: 8px;
+    }
